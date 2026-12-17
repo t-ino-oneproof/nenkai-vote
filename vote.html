@@ -147,7 +147,6 @@ function enterMain(){
 }
 function canVote(){
   if(!state||!state.open||!state.token)return false;
-  if(state.open_until&&Date.parse(state.open_until)<Date.now())return false;
   return true;
 }
 function render(){
